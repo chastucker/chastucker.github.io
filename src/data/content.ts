@@ -63,10 +63,6 @@ export const roles: Role[] = [
        either building it myself or working with other engineers who take pieces of it.`,
       `It ranges pretty widely. Sometimes it's one customer's request, sometimes it's a whole
        new product area. Some of it is AI work and a lot of it isn't.`,
-      // The specifics stay off a public page. Saying so plainly reads as discretion
-      // rather than as having nothing to show, and gives a reader a reason to email.
-      `It's federal work, so I'd rather keep the details off a public page. Happy to talk
-       through them directly.`,
     ],
     stack: ['TypeScript', 'React', 'tRPC', 'Node.js', 'PostgreSQL', 'LLMs'],
   },
@@ -79,10 +75,9 @@ export const roles: Role[] = [
     context: `An app for patients after they left care, to help them keep track of how they
       were doing and support the day to day of staying sober.`,
     body: [
-      `I led the build with two engineers under me on a project team of seven, and we went
-       from an initial brief to both app stores in about 100 days. I set up the architecture,
-       worked with stakeholders to figure out what was going into the release, and made the
-       product and UX calls.`,
+      `I led the build with two engineers under me, and we went from an initial brief to both
+       app stores in about 100 days. I set up the architecture, worked with stakeholders to
+       figure out what was going into the release, and made the product and UX calls.`,
       `It was patient health data, so HIPAA shaped a lot of the early decisions — what we
        could store, where it lived, and who was allowed to see it.`,
       `Hitting 100 days meant cutting a lot. Journaling, a cravings tracker, and medication
