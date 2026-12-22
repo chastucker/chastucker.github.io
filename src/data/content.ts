@@ -29,10 +29,10 @@ export const intro = [
   `I'm a software engineer in Washington, DC. I like taking a rough idea for a product and
    turning it into something that actually ships and runs, whether that's a mobile app, a
    web app, or the backend behind them. Most of my work is in TypeScript.`,
-  `Right now I'm at Trenchant Analytics working on AcqBot, a government acquisition tool.
+  `Right now I'm a full stack developer at Trenchant Analytics.
    Before that I led a small team on a patient app at Zinnia Health that we got into both
-   app stores in about 100 days. Outside of work I'm co-founding Go Travel, where I'm the
-   only one writing code.`,
+   app stores in about 100 days. Outside of work I'm co-founding Go Travel, where I'm
+   responsible for the code.`,
 ];
 
 export type Role = {
@@ -54,17 +54,11 @@ export const roles: Role[] = [
     start: '2024',
     end: 'Present',
     location: 'Remote',
-    href: 'https://acqbot.com',
-    context: `AcqBot is a government acquisition tool.`,
+    // Kept generic on purpose.
     body: [
-      `I work across several of the applications on the platform, building and architecting
-       features up and down the stack — front end, API, and data model. I own a few product
-       areas, which mostly means figuring out what needs to get built and how, and then
-       either building it myself or working with other engineers who take pieces of it.`,
-      `It ranges pretty widely. Sometimes it's one customer's request, sometimes it's a whole
-       new product area. Some of it is AI work and a lot of it isn't.`,
+      `I'm a full stack developer working in TypeScript, React, Node.js, and PostgreSQL.`,
     ],
-    stack: ['TypeScript', 'React', 'tRPC', 'Node.js', 'PostgreSQL', 'LLMs'],
+    stack: [],
   },
   {
     company: 'Zinnia Health',
@@ -83,8 +77,6 @@ export const roles: Role[] = [
       `Hitting 100 days meant cutting a lot. Journaling, a cravings tracker, and medication
        tracking all came out of the first release so we could ship the core thing on time,
        which was checking in and tracking how you're doing after discharge.`,
-      // Download and DAU counts stay off: only a handful of the ~210 patients discharged
-      // each month installed it, so raw usage invites an unflattering denominator.
       `It ended up with a five-star rating on the App Store.`,
       `React Native was the right call for getting onto both platforms that quickly. If I did
        it again I'd probably use Drizzle instead of Prisma.`,
@@ -121,12 +113,12 @@ export const projects: Project[] = [
     description: `A travel app built around a shared map. You pin places you've been or want
       to go, rate them, and add photos. Ratings and photos from everyone stack up on the place
       itself, so a pin ends up being more of a collective record than one person's note. You
-      can also follow other people and filter the map down to just them. I'm writing all of it,
-      the Expo app, the web app, the API, and the infrastructure, and we're aiming to get it on
-      the App Store soon.`,
+      can also follow other people and filter the map down to just them. I'm responsible
+      for the code, so that's the mobile app, the web app, the API, and the infrastructure, and
+      we're aiming to get it on the App Store soon.`,
     stack: ['Expo', 'React Native', 'Next.js', 'tRPC', 'Drizzle', 'Postgres', 'Inngest', 'Fly.io'],
     // Swap for an App Store link once it's live — a link is worth more than a promise.
-    note: 'Co-founding · sole engineer',
+    note: 'Co-founder',
   },
   {
     name: 'wrestling-club',
