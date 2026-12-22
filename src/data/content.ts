@@ -29,9 +29,9 @@ export const intro = [
   `I'm a software engineer in Washington, DC. I like taking a rough idea for a product and
    turning it into something that actually ships and runs, whether that's a mobile app, a
    web app, or the backend behind them. Most of my work is in TypeScript.`,
-  `Right now I'm a full stack developer at Trenchant Analytics.
-   Before that I led a small team on a patient app at Zinnia Health that we got into both
-   app stores in about 100 days. Outside of work I'm co-founding Go Travel, where I'm
+  `Right now I'm a full stack developer at Trenchant Analytics, where I work on a product
+   called AcqBot. Before that I led a small team on a patient app at Zinnia Health that we
+   got into both app stores in about 100 days. Outside of work I'm co-founding Go Travel, where I'm
    responsible for the code.`,
 ];
 
